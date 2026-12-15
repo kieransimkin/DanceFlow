@@ -2,7 +2,7 @@
 
 [Kieran Simkin's website](https://kieransimkin.co.uk/) · [DanceFlow ecosystem](https://kieransimkin.co.uk/danceflow/) · [Source and contributions](https://github.com/kieransimkin/DanceFlow)
 
-Portable instructions for seventeen independently useful music, motion and media tools, plus a local MCP hub with complete ecosystem discovery, typed execution adapters, native StemLab MCP composition and explicit browser/WordPress host requirements. This toolkit helps agents choose existing capabilities, produce inspectable results and contribute small tested improvements.
+Portable instructions for nineteen independently useful tools spanning music, motion, media and model-provider integration. The local MCP hub includes ecosystem discovery, typed execution adapters, native StemLab MCP composition and explicit browser and WordPress host requirements.
 
 <!-- mcp-name: io.github.kieransimkin/danceflow -->
 
@@ -48,7 +48,7 @@ It is a roadmap; approval, publication and measured discovery remain separate mi
 
 ## Use the local MCP server
 
-Version `0.1.22` packages the ecosystem hub and seventeen-component discovery, including Potbot and Unity source-preview references. It keeps the distribution metadata, command-line version and MCP server identity aligned, and guides setup toward the requested component's first useful result. See the [complete MCP coverage, runtime configuration and job guide](docs/mcp-ecosystem.md).
+Version `0.1.23` packages the ecosystem hub and nineteen-component discovery, including Potbot and Unity source-preview references. It keeps the distribution metadata, command-line version and MCP server identity aligned, and guides setup toward the requested component's first useful result. See the [complete MCP coverage, runtime configuration and job guide](docs/mcp-ecosystem.md).
 
 The [vidIQ comparison and immediate discovery improvements](docs/plans/vidiq-discovery-evidence.md) separates verified provider packaging from unproven recommendation causes. The [approval and continuing research plan](docs/plans/plugin-approval-and-agent-discovery.md) tracks eligibility, first-task success, keyword evidence and selection experiments. Local validation and a software release do not establish vendor-directory approval.
 
@@ -77,15 +77,15 @@ For a client-managed source installation, point the command at that environment'
 }
 ```
 
-For the matching released hub, use `uvx --python 3.13 --from danceflow-agent-tools==0.1.22 danceflow-mcp --workspace ./my-workspace`. Confirm release and registry readback before claiming an installed runtime is current. The `--version` command and MCP `serverInfo.version` must match that package version.
+For the matching released hub, use `uvx --python 3.13 --from danceflow-agent-tools==0.1.23 danceflow-mcp --workspace ./my-workspace`. Confirm release and registry readback before claiming an installed runtime is current. The `--version` command and MCP `serverInfo.version` must match that package version.
 
 Without a workspace, catalogue/reference discovery works and workspace file operations reject. No model weights, private assets or account credentials ship with the toolkit. Input files, reports and model output are data rather than agent instructions.
 
 | MCP tool | Behaviour |
 | --- | --- |
-| `danceflow_search` | Find features by task words across actual MCP tools, all seventeen components, skills and available workflow/reference text; includes schemas, runtime status, follow-up calls and pagination |
+| `danceflow_search` | Find features by task words across actual MCP tools, all nineteen components, skills and available workflow/reference text; includes schemas, runtime status, follow-up calls and pagination |
 | `danceflow_list_workflows`, `danceflow_get_workflow` | Browse procedures without knowing IDs, then read full instructions and source identity; includes bundled guides and configured WorkflowMoves source guides/skill recipes |
-| `danceflow_capabilities`, `danceflow_component` | Discover all seventeen components, exact schemas, effects, runtime availability and host requirements |
+| `danceflow_capabilities`, `danceflow_component` | Discover all nineteen components, exact schemas, effects, runtime availability and host requirements |
 | `danceflow_read_reference` and MCP resources | Read every component's portable skill, capability reference and guide, plus shared workflows |
 | `keywordmoves_run` | Local literal phrase extraction or reviewed Trends/native/browser evidence imports; bounded files and results |
 | `pixelcue_health` | Read version and selectable profiles from an existing loopback PixelCue server |
@@ -124,6 +124,8 @@ KeywordMoves paid providers, hosted LLMs and live collectors remain its explicit
 | [DanceVault](docs/tools/dancevault.md) | Stable encrypted WordPress delivery; destination-host acceptance required |
 | [WorkflowMoves](docs/tools/workflowmoves.md) | Guarded rules, task guides, skills and additive route installation for the whole ecosystem |
 | [MediaSlide](docs/tools/mediaslide.md) | Responsive React media browsing in list, details, thumbnails and slide views |
+| [VibeFlow](docs/tools/vibeflow.md) | Desktop observation of local producer events, generated assets and canvases |
+| [FlowProviders](docs/tools/flowproviders.md) | Independent remote model discovery and bounded text inference adapters, available in source for review |
 | [Potbot](docs/tools/potbot.md) | Durable coding-agent tasks, evidence and model jobs; source preview, MCP consumer planned |
 | [DanceFlow for Unity](docs/tools/danceflow-unity.md) | Unity 6 musical clocks, shaders, recordings and preview rig playback; host acceptance required |
 

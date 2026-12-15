@@ -34,4 +34,4 @@ def test_agent_discovery_copy_matches_current_identity():
 
     assert f"Version {version} packages" in overview
     assert f"DanceFlow toolkit {version}: current integration" in toolkit
-    assert "Discover all 17 components" in server
+    assert "Discover all components" in server
