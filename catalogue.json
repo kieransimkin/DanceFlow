@@ -120,6 +120,22 @@
     "experimental": false
   },
   {
+    "name": "vibeflow",
+    "title": "VibeFlow",
+    "repository": "https://github.com/kieransimkin/VibeFlow",
+    "website": "https://kieransimkin.co.uk/danceflow/",
+    "capabilities": "desktop observation of authenticated local producer notifications, generated assets, tiled canvases and workflow image trees",
+    "experimental": false
+  },
+  {
+    "name": "flowproviders",
+    "title": "FlowProviders",
+    "repository": "https://github.com/kieransimkin/FlowProviders",
+    "website": "https://kieransimkin.co.uk/danceflow/",
+    "capabilities": "independent remote model discovery, pricing metadata and bounded text inference adapters; source preview",
+    "experimental": true
+  },
+  {
     "name": "potbot",
     "title": "Potbot",
     "repository": "https://github.com/kieransimkin/potbot",

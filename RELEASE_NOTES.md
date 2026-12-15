@@ -1,3 +1,10 @@
+# DanceFlow 0.1.23
+
+Add VibeFlow and FlowProviders to the catalogue, MCP discovery, portable
+skills and release preflight. VibeFlow has a released desktop runtime.
+FlowProviders is source-only at this release, with provider execution outside
+the DanceFlow hub.
+
 # DanceFlow 0.1.22
 
 Keep the vcpkg candidate available for manual eligibility review while continuing automatic conda and Conan recipe submissions. Align toolkit installation pins and document the verified WordPress.org distribution routes.

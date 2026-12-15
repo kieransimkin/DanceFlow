@@ -29,6 +29,8 @@ COMPONENTS = (
     ("EPK Social Metadata", "kieran-epk-social-metadata", "v", None),
     ("DanceVault", "DanceVault", "v", None),
     ("WorkflowMoves", "WorkflowMoves", "v", None),
+    ("VibeFlow", "VibeFlow", "v", "danceflow-vibeflow"),
+    ("FlowProviders", "FlowProviders", "v", "FlowProviders"),
     ("Potbot", "potbot", "v", "potbot"),
     ("DanceFlow for Unity", "DanceFlow.Unity", "v", None),
     ("DanceFlow toolkit", "DanceFlow", "v", "danceflow-agent-tools"),

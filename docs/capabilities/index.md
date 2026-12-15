@@ -19,6 +19,8 @@ Audited 23 October 2026. Each component has a source-pinned README feature index
 | [WorkflowMoves](workflowmoves.md) | 15 | 5 | v0.1.39 |
 | [DanceVault](dancevault.md) | 5 | 4 | v1.0.1 |
 | [MediaSlide](mediaslide.md) | 7 | 2 | v1.1.26 |
+| [VibeFlow](vibeflow.md) | See upstream | See upstream | v0.3.0 |
+| [FlowProviders](flowproviders.md) | See upstream | See upstream | Source preview |
 | [Potbot](potbot.md) | 12 | 39 | source preview; no stable release |
 | [DanceFlow for Unity](danceflow-unity.md) | 4 | 16 | source preview; no stable release |
 

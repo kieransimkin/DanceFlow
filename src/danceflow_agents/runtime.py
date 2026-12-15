@@ -26,6 +26,7 @@ DISTRIBUTIONS = {
     "framerudiments": "framerudiments", "keywordmoves": "keywordmoves",
     "rastermoves": "rastermoves", "likenessforge": "likenessforge",
     "pixelcue": "pixelcue", "prismmoves": "prismmoves", "thumbmoves": "thumbmoves",
+    "vibeflow": "danceflow-vibeflow", "flowproviders": "FlowProviders",
 }
 MAX_LOG_BYTES = 8 * 1024 * 1024
 PERMISSIONS = ("write", "inference", "download", "network", "publication", "training")
