@@ -118,8 +118,8 @@ def test_actual_stdio_tools_and_rejection(tmp_path):
         inventory = request('tools/call', {'name':'danceflow_capabilities','arguments':{}})
         assert not inventory.get('isError'), inventory
         inventory = inventory['structuredContent']
-        assert len(inventory['ecosystem']['components'])==19
-        for component in ('vibeflow', 'flowproviders'):
+        assert len(inventory['ecosystem']['components'])==20
+        for component in ('vibeflow', 'flowproviders', 'crashmoves'):
             ref = request('resources/read', {'uri': f'danceflow://components/{component}/skill'})
             assert component in ref['contents'][0]['text'].lower()
         assert 'keywordmoves' in inventory and 'mcp_operations' in inventory

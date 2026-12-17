@@ -18,6 +18,7 @@ Read the [catalogue](../catalogue.json), [current feature references](capabiliti
 - [DanceVault](tools/dancevault.md): stable encrypted, password-controlled WordPress delivery with real Apache/nginx test acceptance; destination-host acceptance remains required.
 - [MediaSlide](tools/mediaslide.md): responsive React media browsing across list, details, adjustable thumbnails and double-buffered slide views, with custom renderers and bidirectional pagination.
 - [VibeFlow](tools/vibeflow.md): local desktop observation of producer events, generated assets, tiled canvases and workflow image trees.
+- [CrashMoves](tools/crashmoves.md) records Python and native Windows crash evidence and groups recurring failures.
 - [FlowProviders](tools/flowproviders.md): independently maintained remote model discovery and bounded inference adapters, available in source for review.
 - [Potbot](tools/potbot.md): durable coding-agent tasks, evidence, model jobs, budgets and native PostgreSQL/worker APIs; source preview, DanceFlow MCP consumption planned.
 - [DanceFlow for Unity](tools/danceflow-unity.md): Unity 6 UPM musical clocks, GPU phases, source-bound finite recordings and preview rig playback; Editor/GPU acceptance outstanding.

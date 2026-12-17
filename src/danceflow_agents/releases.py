@@ -31,6 +31,7 @@ COMPONENTS = (
     ("WorkflowMoves", "WorkflowMoves", "v", None),
     ("VibeFlow", "VibeFlow", "v", "danceflow-vibeflow"),
     ("FlowProviders", "FlowProviders", "v", "FlowProviders"),
+    ("CrashMoves", "CrashMoves", "v", "crashmoves"),
     ("Potbot", "potbot", "v", "potbot"),
     ("DanceFlow for Unity", "DanceFlow.Unity", "v", None),
     ("DanceFlow toolkit", "DanceFlow", "v", "danceflow-agent-tools"),

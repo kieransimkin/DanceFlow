@@ -1,3 +1,7 @@
+# DanceFlow 0.1.24
+
+Add CrashMoves to release discovery, the component catalogue, MCP resources and portable guides. The toolkit does not start monitoring or collect private crash data.
+
 # DanceFlow 0.1.23
 
 Add VibeFlow and FlowProviders to the catalogue, MCP discovery, portable
