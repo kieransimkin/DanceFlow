@@ -150,5 +150,13 @@
     "website": "https://kieransimkin.co.uk/danceflow/",
     "capabilities": "Unity 6 UPM musical clocks, GPU phases, source-bound finite recordings and preview rig playback; Editor/GPU acceptance outstanding",
     "experimental": true
+  },
+  {
+    "name": "crashmoves",
+    "title": "CrashMoves",
+    "repository": "https://github.com/kieransimkin/CrashMoves",
+    "website": "https://kieransimkin.co.uk/danceflow/",
+    "capabilities": "Local Python and Windows x64 native crash capture, job attribution, GPU snapshots, fingerprint grouping and redacted issue summaries",
+    "experimental": true
   }
 ]
